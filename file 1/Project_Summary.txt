@@ -1,0 +1,25 @@
+TITANIC DATA ANALYSIS
+
+Rows : 891
+Columns : 12
+
+Overall Survival : 38.38%
+
+Passenger Class Survival
+Pclass
+1    62.962963
+2    47.282609
+3    24.236253
+Name: Survived, dtype: float64
+
+Gender Survival
+Sex
+0    18.890815
+1    74.203822
+Name: Survived, dtype: float64
+
+Average Age
+29.36158249158249
+
+Average Fare
+32.204207968574636
